@@ -1,0 +1,22 @@
+﻿  Features.cpp
+  Utils.cpp
+C:\Users\marin\Desktop\CheatMenuSA\source\Utils.cpp(191,20): error C2065: 'WEAPON_MINIGUN': undeclared identifier
+C:\Users\marin\Desktop\CheatMenuSA\source\Utils.cpp(192,26): error C2065: 'WEAPON_MINIGUN': undeclared identifier
+C:\Users\marin\Desktop\CheatMenuSA\source\Features.cpp(240,10): error C2039: 'm_nPedFlags': is not a member of 'CPed'
+      C:\Users\marin\Desktop\plugin-sdk-master\plugin_sa\game_sa\CPed.h(62,18):
+      see declaration of 'CPed'
+  
+C:\Users\marin\Desktop\CheatMenuSA\source\Features.cpp(241,10): error C2039: 'm_nPedFlags': is not a member of 'CPed'
+      C:\Users\marin\Desktop\plugin-sdk-master\plugin_sa\game_sa\CPed.h(62,18):
+      see declaration of 'CPed'
+  
+C:\Users\marin\Desktop\CheatMenuSA\source\Features.cpp(242,10): error C2039: 'm_nPedFlags': is not a member of 'CPed'
+      C:\Users\marin\Desktop\plugin-sdk-master\plugin_sa\game_sa\CPed.h(62,18):
+      see declaration of 'CPed'
+  
+C:\Users\marin\Desktop\CheatMenuSA\source\Features.cpp(360,42): error C2065: 'WEAPON_PARACHUTE': undeclared identifier
+C:\Users\marin\Desktop\CheatMenuSA\source\Features.cpp(361,76): error C2065: 'WEAPON_PARACHUTE': undeclared identifier
+C:\Users\marin\Desktop\CheatMenuSA\source\Features.cpp(582,35): error C2039: 'm_nTotalAmmo': is not a member of 'CWeapon'
+      C:\Users\marin\Desktop\plugin-sdk-master\plugin_sa\game_sa\CWeapon.h(29,18):
+      see declaration of 'CWeapon'
+  
